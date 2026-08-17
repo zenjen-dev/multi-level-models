@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_osu_glimmix_binomial",
+  "source_file": "SAS Programs/osu r6 all sub num diff bin.sas",
+  "source_blob_sha": "0cb57b89033b789468f03f5f5145f40c0a0cfa7d",
+  "source_commit": "e9294b84edfbbe0e161231459fb6cc914c6ddef5",
+  "notes": "PROC GLIMMIX (method=laplace, dist=binomial link=logit, AR(1) random intercept) on a wide-to-long reshape of a repeated binary outcome with a baseline covariate. Original PROC IMPORT read an SPSS file at a hardcoded Windows path; replaced with a small synthetic 16-subject 0/1 dataset shaped like the columns the script keeps (SUBNUM DRUGCODEN ageclass numberdiffv1mb/v2mb/v3mb Baselinenumber). Model logic (array reshape, CLASS/MODEL/RANDOM/LSMEANS statements) unchanged from source."
+}

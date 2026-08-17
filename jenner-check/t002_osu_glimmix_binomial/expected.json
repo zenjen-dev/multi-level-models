@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-17T23:52:00Z",
+  "_captured_run_id": "r_8ee9a2cc82f544218a02f61ede2ee7f5",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote multidata (16 rows, 7 columns).",
+    "NOTE: Wrote unidata (48 rows, 7 columns).",
+    "NOTE: PROC GLIMMIX data=unidata",
+    "NOTE: ODS OUTPUT: diffs -> drugdiffs",
+    "NOTE: ODS OUTPUT: LSMeans written to 'druglsmeans'."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

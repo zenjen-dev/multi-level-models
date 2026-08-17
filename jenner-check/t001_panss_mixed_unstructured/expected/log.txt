@@ -1,0 +1,42 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA multidata
+
+NOTE: Processing inline DATALINES (16 lines)
+
+NOTE: Read 16 rows from DATALINES.
+NOTE: Wrote multidata (16 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=multidata
+
+NOTE: PROC PRINT completed: 16 observations printed, 8 variables
+NOTE: DATA unidata
+
+
+NOTE: Read 16 rows from multidata.
+NOTE: Wrote unidata (64 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA unidata
+
+
+NOTE: Read 64 rows from unidata.
+NOTE: Wrote unidata (64 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MIXED data=unidata
+
+NOTE: PROC MIXED: using Python wrapper (mixed_renderer.py).
+NOTE: PROC MIXED results written to: ./ods_output/mixed_results.spec.json
+NOTE: Formula: pansstot ~ C(groupcd) + C(time) + C(time):C(groupcd)
+NOTE: Group variable: None
+NOTE: Estimation method: ML (reml=False)
+NOTE: Repeated covariance structure: TYPE=UN
+NOTE: Using GEE for covariance structure: UN
+NOTE: Direct REML for UN: converged=True, nll=91.0547
+NOTE: Direct REML UN: 11 cov params, LL=-143.0307
+NOTE: PROC MIXED ODS Graphics generated.
+NOTE: ODS OUTPUT: LSMeans written to 'groupcdlsmeans'.

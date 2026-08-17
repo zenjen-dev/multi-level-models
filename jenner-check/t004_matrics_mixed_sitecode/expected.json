@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-17T23:56:00Z",
+  "_captured_run_id": "r_d92061e2e6e0478a907d71f0ee075f0a",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote multidata (16 rows, 7 columns).",
+    "NOTE: Wrote unidata (32 rows, 8 columns).",
+    "NOTE: Formula: reasonpsdiff ~ W2MCCBReasoningandProblem + C(groupcd) + C(time) + C(time):C(groupcd)",
+    "NOTE: Formula: reasonpsdiff ~ W2MCCBReasoningandProblem + C(groupcd) + C(time) + C(sitecode) + C(groupcd):C(sitecode) + C(time):C(groupcd) + C(sitecode):C(time):C(groupcd)",
+    "NOTE: ODS OUTPUT: LSMeans written to 'groupcdlsmeans'."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

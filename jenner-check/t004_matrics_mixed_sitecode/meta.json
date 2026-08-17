@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_matrics_mixed_sitecode",
+  "source_file": "SAS Programs/matrics reasonps diff with sitecode.sas",
+  "source_blob_sha": "bf778efcd7540a6ab44ac59e76250f5e04019118",
+  "source_commit": "e9294b84edfbbe0e161231459fb6cc914c6ddef5",
+  "notes": "Two chained PROC MIXED calls on the same reshaped data: a baseline group*time model, then a multi-site model adding sitecode and the three-way sitecode*time*groupcd interaction, each with its own LSMeans diffs. Original PROC IMPORT read an SPSS file at a hardcoded Windows path; replaced with a small synthetic 2-site 16-subject dataset shaped like the columns the script keeps (SubNo2 groupcd YearsILLmonths sitecode MATRICSREASONPSW12W2DIFF/W24W2DIFF W2MCCBReasoningandProblem). Model logic unchanged from source."
+}

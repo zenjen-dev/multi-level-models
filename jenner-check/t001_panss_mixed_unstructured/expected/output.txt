@@ -1,0 +1,148 @@
+
+  Obs  SubNo2  groupcd  W2PANSSSUM  W6PANSSSUM  W12PANSSSUM  W24PANSSSUM  SEXCODE  YearsILLmonths
+-----  ------  -------  ----------  ----------  -----------  -----------  -------  --------------
+    1       1        0          78          74           70           66        1              24
+    2       2        0          82          80           77           75        0              41
+    3       3        0          75          71           69           64        1              12
+    4       4        0          90          85           81           79        1              63
+    5       5        0          68          66           65           62        0               8
+    6       6        0          88          83           80           77        1              30
+    7       7        1          80          72           65           60        0              19
+    8       8        1          76          68           61           55        1              45
+    9       9        1          84          75           68           62        0              27
+   10      10        1          71          63           58           52        1              14
+   11      11        1          92          81           73           67        0              55
+   12      12        1          79          70           63           58        1              22
+   13      13        0          73          70           68           65        0              36
+   14      14        1          86          76           69           61        1               9
+   15      15        0          81          78           75           72        0              48
+   16      16        1          77          67           60           54        1              18
+
+           The Mixed Procedure           
+            Model Information            
+
+Data Set                     WORK.UNIDATA
+Dependent Variable               pansstot
+Covariance Structure                   UN
+Subject Effect                     SubNo2
+Estimation Method                      ML
+Residual Variance Method          Profile
+Fixed Effects SE Method       Model-Based
+Degrees of Freedom Method  Between-Within
+
+                 Class Level Information                  
+
+Class       Levels  Values                                
+--------  --------  --------------------------------------
+SubNo2          16  1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+groupcd          2  0 1                                   
+time             4  1 2 3 4                               
+
+          Dimensions           
+
+Covariance Parameters        11
+Columns in X                  8
+Columns in Z                  0
+Subjects                     16
+Max Obs per Subject           4
+
+         Number of Observations          
+
+Number of Observations Read            64
+Number of Observations Used            64
+Number of Observations Not Used         0
+
+               Iteration History                
+
+Iteration  Evaluations   -2 Log Like   Criterion
+---------  -----------  ------------  ----------
+        0            1  406.46722900            
+        1            1  390.43861600  0.04056202
+        2            1  373.93006900  0.05742470
+        3            1  345.75579000  0.04011938
+        4            3  333.09782200  0.03018027
+        5            1  317.77569700  0.13124305
+        6            4  311.45008700  0.01921433
+        7            1  304.41718100  0.01270556
+        8            1  300.03532400  0.13641282
+        9            7  298.58295200  0.08591328
+       10            3  290.48866500  0.03319607
+       11            1  286.06136200  0.15898984
+
+                                               Convergence criteria met.
+
+
+Covariance Parameter Estimates
+
+Cov Parm  Estimate
+--------  --------
+UN(1,1)    67.2979
+UN(2,1)    54.9819
+UN(2,2)    45.6955
+UN(3,1)    -8.1093
+UN(3,2)    -4.5087
+UN(3,3)    30.9376
+UN(4,1)   -47.1480
+UN(4,2)   -35.0509
+UN(4,3)    55.2387
+UN(4,4)   115.8976
+Residual   64.9572
+
+  Estimated R Correlation Matrix for Subject 1  
+
+Row           ColA      ColB      ColC      ColD
+--------  --------  --------  --------  --------
+A           1.0000    0.9915   -0.1777   -0.5339
+B           0.9915    1.0000   -0.1199   -0.4816
+C          -0.1777   -0.1199    1.0000    0.9225
+D          -0.5339   -0.4816    0.9225    1.0000
+
+           Type 3 Tests of Fixed Effects            
+
+Effect          Num DF    Den DF   F Value    Pr > F
+------------  --------  --------  --------  --------
+groupcd              1      14.0      7.28    0.0173
+time                 3      14.0    154.39    <.0001
+time*groupcd         3      14.0     31.77    <.0001
+
+          Fit Statistics          
+
+Statistic                    Value
+------------------------  --------
+-2 Res Log Likelihood     286.0614
+AIC (Smaller is Better)   306.0614
+AICC (Smaller is Better)  310.2123
+BIC (Smaller is Better)   313.7872
+
+Null Model Likelihood Ratio Test
+
+      DF  Chi-Square  Pr > ChiSq
+--------  ----------  ----------
+       9      119.86      <.0001
+
+                       Solution for Fixed Effects                       
+
+Effect            Estimate  Standard Error        DF   t Value  Pr > |t|
+----------------  --------  --------------  --------  --------  --------
+Intercept          71.7188          1.0655      14.0     67.31    <.0001
+groupcd_0           2.8750          1.0655      14.0      2.70    0.0173
+time_1              8.2813          1.8019      14.0      4.60    0.0004
+time_2              1.9688          1.4427      14.0      1.36    0.1939
+time_3             -2.8438          0.8776      14.0     -3.24    0.0059
+time_1*groupcd_0   -3.5000          1.8019      14.0     -1.94    0.0725
+time_2*groupcd_0   -0.6875          1.4427      14.0     -0.48    0.6410
+time_3*groupcd_0    1.3750          0.8776      14.0      1.57    0.1395
+
+                        Least Squares Means                         
+                        Effect=time*groupcd                         
+
+time*groupcd  Estimate  Standard Error        DF   t Value  Pr > |t|
+------------  --------  --------------  --------  --------  --------
+1 0            79.3750          2.9004      14.0     27.37    <.0001
+1 1            80.6250          2.9004      14.0     27.80    <.0001
+2 0            75.8750          2.3900      14.0     31.75    <.0001
+2 1            71.5000          2.3900      14.0     29.92    <.0001
+3 0            73.1250          1.9665      14.0     37.18    <.0001
+3 1            64.6250          1.9665      14.0     32.86    <.0001
+4 0            70.0000          3.8062      14.0     18.39    <.0001
+4 1            58.6250          3.8062      14.0     15.40    <.0001
