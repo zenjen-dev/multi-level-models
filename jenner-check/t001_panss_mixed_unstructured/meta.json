@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_panss_mixed_unstructured",
+  "source_file": "SAS Programs/panss sum total.sas",
+  "source_blob_sha": "abce2b84ebbfe8716aadbba1adb8a7c128bcc45e",
+  "source_commit": "e9294b84edfbbe0e161231459fb6cc914c6ddef5",
+  "notes": "Repeated-measures PROC MIXED (method=ml, TYPE=UN repeated covariance, group*time LSMeans diffs) on a wide-to-long PANSS total-score reshape. Original PROC IMPORT read an SPSS file at a hardcoded Windows path; replaced with a small synthetic 16-subject dataset shaped like the columns the script keeps (SubNo2 groupcd W2/W6/W12/W24PANSSSUM SEXCODE YearsILLmonths). Model logic (array reshape, CLASS/MODEL/REPEATED/LSMEANS statements) unchanged from source."
+}

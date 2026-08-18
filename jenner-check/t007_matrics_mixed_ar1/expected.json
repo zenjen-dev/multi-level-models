@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-18T00:08:00Z",
+  "_captured_run_id": "r_09ed054b31744763a46f45bedf5798a3",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote multidata (16 rows, 7 columns).",
+    "NOTE: Wrote unidata (32 rows, 8 columns).",
+    "NOTE: Repeated covariance structure: TYPE=AR(1)",
+    "NOTE: Formula: compdiff ~ matricsovcompsitew2 + YearsILLmonths + C(groupcd) + C(time) + C(time):C(groupcd)",
+    "NOTE: ODS OUTPUT: LSMeans written to 'groupcdlsmeans'."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

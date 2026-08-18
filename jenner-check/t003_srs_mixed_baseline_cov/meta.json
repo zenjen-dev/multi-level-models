@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_srs_mixed_baseline_cov",
+  "source_file": "SAS Programs/srs r4 communion diff baseline.sas",
+  "source_blob_sha": "ccb252af90048aa5e7daff9b4bbadad76d75e014",
+  "source_commit": "e9294b84edfbbe0e161231459fb6cc914c6ddef5",
+  "notes": "Repeated-measures PROC MIXED with a continuous baseline covariate in the fixed-effects model (method=ml, TYPE=UN repeated covariance, drug*time LSMeans diffs). Original PROC IMPORT read an SPSS file at a hardcoded Windows path; replaced with a small synthetic 16-subject dataset shaped like the columns the script keeps (SUBNUM DRUGCODEN SRS2CommuniondiffV1/V2/V3MBAS BASELINESRS2Communion). Model logic unchanged from source."
+}

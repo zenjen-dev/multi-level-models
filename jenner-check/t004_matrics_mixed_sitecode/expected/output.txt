@@ -1,0 +1,269 @@
+
+  Obs  SubNo2  groupcd  YearsILLmonths  sitecode  MATRICSREASONPSW12W2DIFF  MATRICSREASONPSW24W2DIFF  W2MCCBReasoningandProblem
+-----  ------  -------  --------------  --------  ------------------------  ------------------------  -------------------------
+    1       1        0              24         1                         3                         5                         38
+    2       2        0              41         1                         1                         2                         42
+    3       3        0              12         2                         4                         6                         35
+    4       4        0              63         2                         0                         1                         40
+    5       5        0               8         1                         5                         7                         44
+    6       6        0              30         2                         2                         3                         39
+    7       7        1              19         1                         6                         9                         33
+    8       8        1              45         1                         4                         7                         36
+    9       9        1              27         2                         7                        10                         31
+   10      10        1              14         2                         5                         8                         34
+   11      11        1              55         1                         8                        12                         30
+   12      12        1              22         2                         6                         9                         32
+   13      13        0              36         1                         2                         4                         41
+   14      14        1               9         2                         9                        13                         29
+   15      15        0              48         1                         1                         3                         43
+   16      16        1              18         2                         7                        11                         31
+
+           The Mixed Procedure           
+            Model Information            
+
+Data Set                     WORK.UNIDATA
+Dependent Variable           reasonpsdiff
+Covariance Structure                   UN
+Subject Effect                     SubNo2
+Estimation Method                      ML
+Residual Variance Method          Profile
+Fixed Effects SE Method       Model-Based
+Degrees of Freedom Method  Between-Within
+
+                 Class Level Information                  
+
+Class       Levels  Values                                
+--------  --------  --------------------------------------
+SubNo2          16  1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+groupcd          2  0 1                                   
+time             2  1 2                                   
+
+          Dimensions           
+
+Covariance Parameters         4
+Columns in X                  5
+Columns in Z                  0
+Subjects                     16
+Max Obs per Subject           2
+
+         Number of Observations          
+
+Number of Observations Read            32
+Number of Observations Used            32
+Number of Observations Not Used         0
+
+               Iteration History                
+
+Iteration  Evaluations   -2 Log Like   Criterion
+---------  -----------  ------------  ----------
+        0            1  117.00766100            
+        1            2   98.79541300  0.03560187
+        2            1   94.01999900  0.03210389
+        3            1   89.86443900  0.03184664
+        4            1   85.84524300  0.03348178
+        5            1   81.70129900  0.03937368
+        6            1   76.87583500  0.09951077
+        7            2   71.43521200  0.07608373
+        8            2   68.49346300  0.02694947
+        9            1   67.92217200  0.00653788
+       10            1   67.99754400  0.00064150
+       11            1   68.09483300  0.00000834
+       12            1   68.10988300  0.00000000
+
+                                               Convergence criteria met.
+
+
+Covariance Parameter Estimates
+
+Cov Parm  Estimate
+--------  --------
+UN(1,1)     2.1734
+UN(2,1)     2.6748
+UN(2,2)     3.4440
+Residual    2.8087
+
+Estimated R Correlation Matrix for Subject 1
+
+Row           ColA      ColB
+--------  --------  --------
+A           1.0000    0.9777
+B           0.9777    1.0000
+
+                  Type 3 Tests of Fixed Effects                  
+
+Effect                       Num DF    Den DF   F Value    Pr > F
+-------------------------  --------  --------  --------  --------
+groupcd                           1      13.0      7.83    0.0151
+time                              1      13.0    373.33    <.0001
+time*groupcd                      1      13.0     45.73    <.0001
+W2MCCBReasoningandProblem         1      13.0      3.00    0.1070
+
+          Fit Statistics          
+
+Statistic                    Value
+------------------------  --------
+-2 Res Log Likelihood      68.1099
+AIC (Smaller is Better)    74.1099
+AICC (Smaller is Better)   74.9670
+BIC (Smaller is Better)    76.4276
+
+Null Model Likelihood Ratio Test
+
+      DF  Chi-Square  Pr > ChiSq
+--------  ----------  ----------
+       2       48.46      <.0001
+
+                           Solution for Fixed Effects                            
+
+Effect                     Estimate  Standard Error        DF   t Value  Pr > |t|
+-------------------------  --------  --------------  --------  --------  --------
+Intercept                   12.7368          4.1286      13.0      3.09    0.0087
+groupcd_0                   -1.7504          0.6256      13.0     -2.80    0.0151
+time_1                      -1.2500          0.0647      13.0    -19.32    <.0001
+time_1*groupcd_0             0.4375          0.0647      13.0      6.76    <.0001
+W2MCCBReasoningandProblem   -0.1969          0.1137      13.0     -1.73    0.1070
+
+                        Least Squares Means                         
+                        Effect=time*groupcd                         
+
+time*groupcd  Estimate  Standard Error        DF   t Value  Pr > |t|
+------------  --------  --------------  --------  --------  --------
+1 0             3.0621          0.7012      13.0      4.37    0.0008
+1 1             5.6879          0.7012      13.0      8.11    <.0001
+2 0             4.6871          0.8065      13.0      5.81    <.0001
+2 1             9.0629          0.8065      13.0     11.24    <.0001
+           The Mixed Procedure           
+            Model Information            
+
+Data Set                     WORK.UNIDATA
+Dependent Variable           reasonpsdiff
+Covariance Structure                   UN
+Subject Effect                     SubNo2
+Estimation Method                      ML
+Residual Variance Method          Profile
+Fixed Effects SE Method       Model-Based
+Degrees of Freedom Method  Between-Within
+
+                 Class Level Information                  
+
+Class       Levels  Values                                
+--------  --------  --------------------------------------
+SubNo2          16  1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+groupcd          2  0 1                                   
+time             2  1 2                                   
+sitecode         2  1 2                                   
+
+          Dimensions           
+
+Covariance Parameters         4
+Columns in X                  9
+Columns in Z                  0
+Subjects                     16
+Max Obs per Subject           2
+
+         Number of Observations          
+
+Number of Observations Read            32
+Number of Observations Used            32
+Number of Observations Not Used         0
+
+               Iteration History                
+
+Iteration  Evaluations   -2 Log Like   Criterion
+---------  -----------  ------------  ----------
+        0            1  108.63863000            
+        1            2   91.23025000  0.03241154
+        2            1   86.22965000  0.02949057
+        3            1   81.70632600  0.03186562
+        4            1   76.72737000  0.06492091
+        5            2   71.56397600  0.24337457
+        6            4   66.79055900  0.02838002
+        7            1   66.31718000  0.01008712
+        8            1   66.51837400  0.00192118
+        9            1   66.84441200  0.00009982
+       10            1   66.95300300  0.00000033
+       11            1   66.95995100  0.00000000
+
+                                               Convergence criteria met.
+
+
+Covariance Parameter Estimates
+
+Cov Parm  Estimate
+--------  --------
+UN(1,1)     2.2408
+UN(2,1)     2.7174
+UN(2,2)     3.4719
+Residual    2.8563
+
+Estimated R Correlation Matrix for Subject 1
+
+Row           ColA      ColB
+--------  --------  --------
+A           1.0000    0.9743
+B           0.9743    1.0000
+
+                  Type 3 Tests of Fixed Effects                  
+
+Effect                       Num DF    Den DF   F Value    Pr > F
+-------------------------  --------  --------  --------  --------
+groupcd                           1      11.0      5.77    0.0351
+time                              1      11.0    328.56    <.0001
+sitecode                          1      11.0      0.27    0.6149
+groupcd*sitecode                  1      11.0      1.20    0.2960
+time*groupcd                      1      11.0     43.74    <.0001
+sitecode*time*groupcd             2      11.0      0.75    0.4951
+W2MCCBReasoningandProblem         1      11.0      2.39    0.1507
+
+          Fit Statistics          
+
+Statistic                    Value
+------------------------  --------
+-2 Res Log Likelihood      66.9600
+AIC (Smaller is Better)    72.9600
+AICC (Smaller is Better)   73.8171
+BIC (Smaller is Better)    75.2777
+
+Null Model Likelihood Ratio Test
+
+      DF  Chi-Square  Pr > ChiSq
+--------  ----------  ----------
+       2       40.11      <.0001
+
+                                  Solution for Fixed Effects                                   
+
+Effect                                   Estimate  Standard Error        DF   t Value  Pr > |t|
+---------------------------------------  --------  --------------  --------  --------  --------
+Intercept                                 13.6730          5.2875      11.0      2.59    0.0253
+groupcd_0                                 -1.6908          0.7037      11.0     -2.40    0.0351
+time_1                                    -1.2333          0.0680      11.0    -18.13    <.0001
+sitecode_1                                 0.2439          0.4712      11.0      0.52    0.6149
+groupcd_0*sitecode_1                       0.4797          0.4372      11.0      1.10    0.2960
+time_1*groupcd_0                           0.4500          0.0680      11.0      6.61    <.0001
+sitecode_1*time_1*C(groupcd, Sum)[mean]   -0.0500          0.0680      11.0     -0.73    0.4778
+sitecode_1*time_1*groupcd_0               -0.0667          0.0680      11.0     -0.98    0.3482
+W2MCCBReasoningandProblem                 -0.2261          0.1464      11.0     -1.54    0.1507
+
+                        Least Squares Means                         
+                        Effect=time*groupcd                         
+
+time*groupcd  Estimate  Standard Error        DF   t Value  Pr > |t|
+------------  --------  --------------  --------  --------  --------
+1 0             3.0309          0.7669      11.0      3.95    0.0023
+1 1             5.5125          0.7930      11.0      6.95    <.0001
+2 0             4.5976          0.8674      11.0      5.30    0.0003
+2 1             8.8792          0.8905      11.0      9.97    <.0001
+
+                             Least Squares Means                             
+                        Effect=sitecode*time*groupcd                         
+
+sitecode*time*groupcd  Estimate  Standard Error        DF   t Value  Pr > |t|
+---------------------  --------  --------------  --------  --------  --------
+1 1 0                    3.6379          1.0443      11.0      3.48    0.0051
+1 1 1                    5.2934          0.9779      11.0      5.41    0.0002
+1 2 0                    5.4379          1.1562      11.0      4.70    0.0006
+1 2 1                    8.6268          1.1690      11.0      7.38    <.0001
+2 1 0                    2.4239          0.9068      11.0      2.67    0.0217
+2 1 1                    5.7317          0.9626      11.0      5.95    <.0001
+2 2 0                    3.7573          1.1102      11.0      3.38    0.0061
+2 2 1                    9.1317          1.0830      11.0      8.43    <.0001

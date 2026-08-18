@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_matrics_mixed_ar1",
+  "source_file": "SAS Programs/matrics composite diff ar.sas",
+  "source_blob_sha": "9f80c193c1dfb0a6c90f274b625db65d2d267710",
+  "source_commit": "e9294b84edfbbe0e161231459fb6cc914c6ddef5",
+  "notes": "Three chained PROC MIXED calls, each with REPEATED ... TYPE=AR(1) (first-order autoregressive covariance) rather than the TYPE=UN used by the other PROC MIXED bundles in this PR (t001/t003/t004/t006) -- baseline covariate only, then + SEXCODE interaction, then + YearsILLmonths as a second covariate. Original PROC IMPORT read an SPSS file at a hardcoded Windows path; replaced with a small synthetic 16-subject dataset shaped like the columns the script keeps (SubNo2 groupcd YearsILLmonths SEXCODE MATRICSCOMPOSITEW12W2DIFF/W24W2DIFF matricsovcompsitew2). Model logic unchanged from source."
+}

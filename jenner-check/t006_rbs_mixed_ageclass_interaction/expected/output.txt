@@ -1,0 +1,164 @@
+
+  Obs  SUBNUM  DRUGCODEN  Totalbaselineperseverativebehavi  Totalbaselineperseverativebehav1  Totalbaselineperseverativebehav2  Perseverativebehaviortotalbaseli  IIDscoire  ageclass
+-----  ------  ---------  --------------------------------  --------------------------------  --------------------------------  --------------------------------  ---------  --------
+    1       1          0                                 5                                 4                                 3                                 6         41         0
+    2       2          0                                 6                                 5                                 4                                 7         38         1
+    3       3          0                                 4                                 3                                 3                                 5         44         0
+    4       4          0                                 7                                 6                                 5                                 8         39         1
+    5       5          0                                 5                                 4                                 4                                 6         42         0
+    6       6          0                                 6                                 5                                 4                                 7         37         1
+    7       7          1                                 5                                 3                                 1                                 6         45         0
+    8       8          1                                 6                                 3                                 1                                 7         40         1
+    9       9          1                                 4                                 2                                 1                                 5         43         0
+   10      10          1                                 7                                 4                                 2                                 8         36         1
+   11      11          1                                 5                                 2                                 1                                 6         46         0
+   12      12          1                                 6                                 3                                 2                                 7         39         1
+   13      13          0                                 4                                 4                                 3                                 5         41         0
+   14      14          1                                 5                                 2                                 0                                 6         44         1
+   15      15          0                                 6                                 5                                 5                                 7         40         0
+   16      16          1                                 4                                 2                                 1                                 5         38         1
+
+           The Mixed Procedure           
+            Model Information            
+
+Data Set                     WORK.UNIDATA
+Dependent Variable            rbspersdiff
+Covariance Structure                   UN
+Subject Effect                     SUBNUM
+Estimation Method                      ML
+Residual Variance Method          Profile
+Fixed Effects SE Method       Model-Based
+Degrees of Freedom Method  Between-Within
+
+                  Class Level Information                  
+
+Class        Levels  Values                                
+---------  --------  --------------------------------------
+SUBNUM           16  1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+DRUGCODEN         2  0 1                                   
+time              3  1 2 3                                 
+ageclass          2  0 1                                   
+
+          Dimensions           
+
+Covariance Parameters         7
+Columns in X                 13
+Columns in Z                  0
+Subjects                     16
+Max Obs per Subject           3
+
+         Number of Observations          
+
+Number of Observations Read            48
+Number of Observations Used            48
+Number of Observations Not Used         0
+
+                                               Convergence criteria met.
+
+
+Covariance Parameter Estimates
+
+Cov Parm  Estimate
+--------  --------
+UN(1,1)     0.0000
+UN(2,1)    -0.0000
+UN(2,2)     3.5944
+UN(3,1)    -0.0000
+UN(3,2)     0.0051
+UN(3,3)     1.3386
+Residual    1.6443
+
+Estimated R Correlation Matrix for Subject 1
+
+Row           ColA      ColB      ColC
+--------  --------  --------  --------
+A           1.0000    0.0000    0.0000
+B           0.0000    1.0000    0.0023
+C           0.0000    0.0023    1.0000
+
+                       Type 3 Tests of Fixed Effects                        
+
+Effect                              Num DF    Den DF       F Value    Pr > F
+--------------------------------  --------  --------  ------------  --------
+DRUGCODEN                                1      11.0         12.75    0.0044
+time                                     2      11.0         50.64    <.0001
+ageclass                                 1      11.0          0.92    0.3586
+time*DRUGCODEN                           2      11.0          9.73    0.0037
+ageclass*DRUGCODEN                       1      11.0          0.01    0.9322
+ageclass*time*DRUGCODEN                  4      11.0          0.45    0.7736
+Perseverativebehaviortotalbaseli         1      11.0  933332741.41    <.0001
+
+          Fit Statistics           
+
+Statistic                     Value
+------------------------  ---------
+-2 Res Log Likelihood     -177.2640
+AIC (Smaller is Better)   -165.2640
+AICC (Smaller is Better)  -163.2153
+BIC (Smaller is Better)   -160.6285
+
+Null Model Likelihood Ratio Test
+
+      DF  Chi-Square  Pr > ChiSq
+--------  ----------  ----------
+       5      209.23      <.0001
+
+                                   Solution for Fixed Effects                                    
+
+Effect                                     Estimate  Standard Error        DF   t Value  Pr > |t|
+-----------------------------------------  --------  --------------  --------  --------  --------
+Intercept                                   -2.5167          0.1914      11.0    -13.15    <.0001
+DRUGCODEN_0                                  0.6833          0.1914      11.0      3.57    0.0044
+time_1                                       1.5167          0.1914      11.0      7.93    <.0001
+time_2                                      -0.2167          0.3410      11.0     -0.64    0.5381
+ageclass_0                                   0.1833          0.1914      11.0      0.96    0.3586
+time_1*DRUGCODEN_0                          -0.6833          0.1914      11.0     -3.57    0.0044
+time_2*DRUGCODEN_0                           0.1500          0.3410      11.0      0.44    0.6685
+ageclass_0*DRUGCODEN_0                      -0.0167          0.1914      11.0     -0.09    0.9322
+ageclass_0*time_1*C(DRUGCODEN, Sum)[mean]   -0.1833          0.1914      11.0     -0.96    0.3586
+ageclass_0*time_2*C(DRUGCODEN, Sum)[mean]   -0.0167          0.3410      11.0     -0.05    0.9619
+ageclass_0*time_1*DRUGCODEN_0                0.0167          0.1914      11.0      0.09    0.9322
+ageclass_0*time_2*DRUGCODEN_0               -0.0500          0.3410      11.0     -0.15    0.8861
+Perseverativebehaviortotalbaseli             1.0000          0.0000      11.0  30550.49    <.0001
+
+                          Least Squares Means                          
+                         Effect=time*DRUGCODEN                         
+
+time*DRUGCODEN  Estimate  Standard Error        DF    t Value  Pr > |t|
+--------------  --------  --------------  --------  ---------  --------
+1 0               5.3125          0.0000      11.0  141853.44    <.0001
+1 1               5.3125          0.0000      11.0  143647.84    <.0001
+2 0               4.4125          0.6923      11.0       6.37    <.0001
+2 1               2.7458          0.6923      11.0       3.97    0.0022
+3 0               3.7125          0.4225      11.0       8.79    <.0001
+3 1               1.2792          0.4225      11.0       3.03    0.0115
+
+                          Least Squares Means                          
+                         Effect=time*DRUGCODEN                         
+
+time*DRUGCODEN  Estimate  Standard Error        DF    t Value  Pr > |t|
+--------------  --------  --------------  --------  ---------  --------
+1 0               5.3125          0.0000      11.0  141853.44    <.0001
+1 1               5.3125          0.0000      11.0  143647.84    <.0001
+2 0               4.4125          0.6923      11.0       6.37    <.0001
+2 1               2.7458          0.6923      11.0       3.97    0.0022
+3 0               3.7125          0.4225      11.0       8.79    <.0001
+3 1               1.2792          0.4225      11.0       3.03    0.0115
+
+                              Least Squares Means                               
+                         Effect=ageclass*DRUGCODEN*time                         
+
+ageclass*DRUGCODEN*time  Estimate  Standard Error        DF    t Value  Pr > |t|
+-----------------------  --------  --------------  --------  ---------  --------
+0 0 1                      5.3125          0.0000      11.0  111223.47    <.0001
+0 0 2                      4.5125          0.8479      11.0       5.32    0.0002
+0 0 3                      4.1125          0.5174      11.0       7.95    <.0001
+0 1 1                      5.3125          0.0001      11.0   86405.20    <.0001
+0 1 2                      2.9792          1.0946      11.0       2.72    0.0199
+0 1 3                      1.6458          0.6680      11.0       2.46    0.0315
+1 0 1                      5.3125          0.0001      11.0   79638.88    <.0001
+1 0 2                      4.3125          1.0946      11.0       3.94    0.0023
+1 0 3                      3.3125          0.6680      11.0       4.96    0.0004
+1 1 1                      5.3125          0.0000      11.0  116245.27    <.0001
+1 1 2                      2.5125          0.8479      11.0       2.96    0.0129
+1 1 3                      0.9125          0.5174      11.0       1.76    0.1055

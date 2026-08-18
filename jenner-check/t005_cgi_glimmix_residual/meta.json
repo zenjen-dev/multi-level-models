@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_cgi_glimmix_residual",
+  "source_file": "SAS Programs/cgi-I tot glm.sas",
+  "source_blob_sha": "9646553596ea32bc42c0dece50166c05ee8675ed",
+  "source_commit": "e9294b84edfbbe0e161231459fb6cc914c6ddef5",
+  "notes": "PROC GLIMMIX with explicit per-effect DDF (ddf=89,89,89), a subject-level unstructured random intercept, a separate RANDOM _residual_ statement, and an ilink-transformed LSMeans display -- structurally distinct from the other GLIMMIX bundle in this PR (t002, which is binomial/logit + AR(1)). Original PROC IMPORT read an SPSS file at a hardcoded Windows path; replaced with a small synthetic 16-subject dataset shaped like the columns the script keeps (SUBNUM DRUGCODEN degreeofimprovementV1/V2/V3 IIDscoire). Model logic unchanged from source. (A sibling script in this repo, cgi-I tot glm2 effectsi.sas, uses the %effectsize_rep macro's PROC MIXED OUTPM= option, which Jenner does not currently materialize as a dataset -- a known gap already covered by an existing upstream regression test, so that script was not used for a bundle here.)"
+}

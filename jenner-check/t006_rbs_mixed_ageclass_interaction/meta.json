@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_rbs_mixed_ageclass_interaction",
+  "source_file": "SAS Programs/rbs dis over60 persev diff ageclass.sas",
+  "source_blob_sha": "e973874b06725032f274453fb987279775ad8b74",
+  "source_commit": "e9294b84edfbbe0e161231459fb6cc914c6ddef5",
+  "notes": "PROC MIXED with a three-way ageclass*time*DRUGCODEN interaction on top of the baseline covariate, plus two LSMeans requests (a repeated time*DRUGCODEN request and a three-way ageclass*DRUGCODEN*time request) feeding one ODS OUTPUT dataset -- the widest fixed-effects model and only bundle in this PR combining an extra CLASS covariate with a three-way interaction and duplicate LSMeans requests. Original PROC IMPORT read an SPSS file at a hardcoded Windows path; replaced with a small synthetic 16-subject dataset shaped like the columns the script keeps (SUBNUM DRUGCODEN Totalbaselineperseverativebehavi/1/2 Perseverativebehaviortotalbaseli IIDscoire ageclass). Model logic unchanged from source."
+}
